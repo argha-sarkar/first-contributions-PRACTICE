@@ -69,6 +69,7 @@ Hello Everyone
 -[Murali Krishna](https://github.com/M-krishnaa) - Halo!!
 -[Labiba Ahmad](https://github.com/Bibz-a) -finally starting this lol !
 -[Kushal](https://github.com/kushal0792) - learning something new daily!
+-[Jahnavi](https://github.com/jahnav123)
 - [Siyanbola Samuel](https://github.com/Sammy-Softway) - Excited to make my first open-source contribution!
 - Glenn-G in the house!!
 [Louis Paul](/github.com/sirPP) Digitalization of systems
@@ -10257,4 +10258,8 @@ Learning to open source
 - [Tahir Hassan (tahirdotdev)](https://github.com/tahirdotdev-tdd) - Hi everyone! This is my first ever open-source contribution, and I'm happy about it.
 - [Devansh jain](https://github.com/devanshjaincampaign-tech) - My first open-source contribution!
 - [Ahmed Hossam](https://github.com/ahmed013python) - My first open-source contribution!
+<<<<<<< HEAD
+- [Mohammad Abubakkar](https://github.com/abbubakkar576) - My first open source contribution
+=======
 - [Marcin](https://github.com/mrbrachol) -> no more
+>>>>>>> upstream/main
